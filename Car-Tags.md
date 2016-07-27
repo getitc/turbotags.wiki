@@ -160,7 +160,7 @@ MedPayLimit|Integer|The coverage amount for Medical Payments coverage selected i
 MedPayPremium|Float|The chargeable premium for Medical Payments coverage.|"medpaypremium","car1","100.00"
 MexicoCoverage|Boolean|True if coverage for vehicle use in Mexico is selected in the interface.|"mexicocoverage","car1","N"
 MexicoPremium|Float|The chargeable premium for Mexico coverage.|"mexicopremium","car1","100.00"
-Miles|Integer|The number of miles the vehicle is driven|"miles","car1","15000"
+Miles|Integer|The number of miles the vehicle is driven to work|"miles","car1","15"
 MilitaryPIP|Boolean|True if coverage for Military PIP is to be written on the car|"militarypip","car1","N"
 Model|String|The model of the car|"model","car1","CIVIC"
 MSRP|Integer|The Manufacturer’s Suggest Retail Price of the car|"msrp","car1","10000"
