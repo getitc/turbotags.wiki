@@ -1,7 +1,7 @@
 The tags at this level all have a scope of “drvX”.
 
 Tag|Type|Description|Example
----|---|---|---
+--|--|---|---
 Address1|String|The first line of the driver’s address|"address1", "drv1", "10 Nowhere Lane"
 Address2|String|The second line of the driver’s address|"address2", "drv1", "Building J"
 BankLienJudgStat|Boolean|True if there an existing bank lien or judgment against the driver|"banklienjudgstat", "drv1", "Y"
