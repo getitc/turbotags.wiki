@@ -212,3 +212,4 @@ WrittenByFirstName|String|The first name of the agent/csr completing the applica
 WrittenByInitial|String|The middle initial of the agent/csr completing the application|"writtenbyinitial", "pol0", "A"
 WrittenByLastName|String|The last name of the agent/csr completing the application|"writtenbylastname", "pol0", "User"
 ZipCode|String|The ZIP Code of the Named Insured’s address.|"zipcode", "pol0", "75006"
+NumOfCarrierReasonNotBound|Integer|The number of times a quote was bridged on the policy|"numofcarrierreasonnotbound", "pol0", "1"
