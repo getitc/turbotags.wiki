@@ -269,6 +269,8 @@ S|
 
 #### Violation Codes
 
+This list applies to every state except California. See the next section below for California violation codes.
+
 Code|Violation|Attribute1|Attribute2
 ---|---|---|---
 1|Consuming Alcohol While Driving||
@@ -415,6 +417,247 @@ Code|Violation|Attribute1|Attribute2
 141|Underinsured Motorist Claim|Amount of Claim|
 142|Medical Payments Claim|Amount of Claim|
 
+#### CA Violation Codes
+California has a unique set of violation codes as described below.
+
+Code|Violation|Attribute1|Attribute2
+---|---|---|---
+501|Accident, with Pedestrian|Bodily Injury|Physical Damage
+502|Accident, At-Fault - No Injury||Physical Damage
+503|Accident, At Fault - Injury|Bodily Injury|Physical Damage
+504|Failed to Report Accident Within 24 Hours - 20008a||
+505|Accident, Not At Fault||
+506|Aggravated Assault with an Auto||
+507|All Other Moving Violations||
+508|All Other Non-Moving Violations||
+509|Allow Unlawful Operation of Vehicle||
+510|Allow Unlicensed Driver to Drive - 14607,14604a||
+511|Altered or Forged VIN||
+512|Failure to Obey Device - 21461,21462,23336,21461a,21454c||
+513|Unsafe Starting/Backing of Vehicle - 22106||
+514|Diamond Lane - 21655.5||
+515|Diamond Lane - Cross Double Line - 21655.8||
+516|Careless Driving||
+517|Unsafe Lane Change - 21658a, 21658b||
+518|Changing Driver in Moving Vehicle||
+519|Coasting with Gears Disengaged||
+520|Claim - Comprehensive|Amount of Claim|
+521|Consuming Alcohol While Driving - 23220||
+522|Conviction of Insurance Fraud||
+523|Criminal Negligence||
+524|Crossing Center Median||
+525|Crossing Divided Highway - 21651a||
+526|Crossing Yellow Line - 21655.8a||
+527|Disobey Policy Officer - 2800, 2817||
+528|Disobey Toll Highway Officer - 23253||
+529|Display Altered/Counterfeit Drivers License - 14610 a8||
+530|Display Another Persons Drivers License - 14610 a3||
+531|Disregard No Passing Zone||
+532|Disregard of Safety||
+533|Driving Left of Center - 21752a,21752b,21752c||
+534|Driver's View Obstructed - 21700||
+535|Driving at Night Without Lights - 24250||
+536|Driving on Left Side of Roadway||
+537|Driving on Shoulder - 21755a||
+538|Driving on Sidewalk - 21663||
+539|Driving on Wrong Side of Road||
+540|Driving Over Fire Hose - 21708||
+541|Driving School Bus While Intoxicated||
+542|Driving Through Safety Zone - 21709||
+543|Driving Too Fast for Conditions||
+544|Driving Too Slow for Conditions - 22400a,22400b,21654a||
+545|Driving Without Owners Consent||
+546|Driving While Suspended/Revoked - 14601a,14601.1||
+547|Driving with Expired Registration - 4152.5, 4152a||
+548|Driving Without a License or Permit - 12500a,12509c,12509d||
+549|Driving Wrong Way on One-Way - 21657||
+550|Driving Wrong Side/ Divided Highway - 21651b,21651c||
+551|Driving Under Minimum Speed Limit - 22400||
+552|DUI, Alcohol - No Injury - 23152a,23152b,23152d|Blood Alcohol|
+553|DUI, Alcohol or Drugs - Injury or Death - 23153a,23153b,23153d|Blood Alcohol|Bodily Injury
+554|Minor Driving with BAC of .05% or More - 23140a,23140b||
+555|Minor BAC .01% or More - 23136||
+556|Duplicate Drivers License - 14610 a7||
+557|Education Program Required||
+558|Evade Peace Officer - No Injury 2800.1||
+559|Evade Peace Officer - Reckless Driving - 2800.2||
+560|Evade Peace Officer - Injury - 2800.3|Bodily Injury|
+561|Excessive Acceleration||
+562|Fail to Control Speed||
+563|Fail to Control Vehicle||
+564|Failure to Display Drivers License - 12952||
+565|Failure to Exchange Information after Accident - 16025a||
+566|Improper Turn or No Signal - 22108,22110,22111a,22111b||
+567|Vehicle Xing, Evading Toll - 23302||
+568|Fail to Stop for Approaching Train - 22451a,22451b||
+569|Stop Required/Railroad Crossing - 22450b,22452b,22452c||
+570|Fail to Stop for Red Light - 21453a,21453c||
+571|Fail to Stop for Stop Sign - 22450a||
+572|Fail to Wear Seat Belt - 27315d,27315e||
+573|Yielding Right-of-Way to Pedestrian-21952,21950a,21945b||
+574|Failure to Yield Right of Way - 21661,21802,21803||
+575|Failure to Yield to Emergency Vehicle - 21806a||
+576|Failure of Duty upon Injury or Death-20003a,20003b,20004||
+577|Failure to Dim Lights - 24409, 24409a,24409b||
+578|Failure to Keep Right - 21650||
+579|Failure to Sound Horn - 27001a||
+580|False Evidence of Registration - 4462.5,4463a||
+581|Felony Involving a Motor Vehicle||
+582|Following Improperly||
+583|Following Too Closely - 21703||
+584|Distance Between Vehicles - 21704,21705,21706||
+585|Giving Improper Signal - 22111||
+586|Homicide with a Motor Vehicle||
+587|Passing on Right/Shoulder - 21754,21755||
+588|Illegal Transportation of Alcohol||
+589|Impeding Traffic Movement - 22400a||
+590|Refusal to Submit to Test - 13353,13353a,23157||
+591|Improper Driving||
+592|Freeway Ramp/Entering/Exiting - 21664||
+593|Improper Merging into Traffic||
+594|Passing - 21750,21756,21757,21758,21751,21756a,21756b||
+595|Stop for School Bus - 22454||
+596|Improper Start||
+597|Improper Towing or Riding - 21712a||
+598|Improper Lane Use - 21656||
+599|Increase Speed While Being Passed||
+600|Leave Vehicle with Engine Running||
+601|Hit and Run - Injury - 20001a|Bodily Injury|
+602|Hit and Run - No Injury - 20002a,20002b||
+603|Light Violations||
+604|Loan Drivers License to Another - 14610a2,14610a5||
+605|Claim - Medical Payments|Amount of Claim|
+606|Motor Vehicle Inspection Violation||
+607|Motorcycle/Passengers and Equipment - 27800||
+608|Negligent Collision||
+609|Negligent Driving||
+610|No Chauffeurs License||
+611|No Drivers License - 12951a, 12815||
+612|No Liability Insurance in Force - 16457a||
+613|No Motorcycle Qualification - 12500||
+614|Obtaining License by Misrepresentation - 13004a||
+615|Open Container - Driving - 23222a||
+616|Open Container - Possession - 23223,23225||
+617|Operating During Life Suspension||
+618|Operating Out of Classification - 12500b,12500c,12500d||
+619|Operating Where Prohibited||
+620|Unsafe/Unlawfully Equipped Vehicle - 24002||
+621|Overheight Vehicle||
+622|Overlength Vehicle||
+623|Parking on Roadway||
+624|Possession of Controlled Substance - 23222b||
+625|Illegal Turn/U-Turn - 22102,22103,22104,22105||
+626|Illegal Turn/U-Turn at Intersection - 22100.5||
+627|Protective Head Gear Violation||
+628|Speed Contest/Exhibition of Speed - 23109a,23109c||
+629|Speed Contest/Aid, Abet - 23109b, 23109d||
+630|Reckless Driving - No Injury - 23103a,23103b||
+631|Reckless Driving - Injury - 23104a|Bodily Injury|
+632|Speeding - 22348a,22350,22352a,22352b,22351a,22351b|Amount Over Limit|
+633|Speeding Over 65 - 22349|Amount Over Limit|
+634|Speeding Over 100 - 22348b|Amount Over Limit|
+635|Speeding, Truck/Tractor - 22406a|Amount Over Limit|
+636|Speed in a Construction Zone - 22362|Amount Over Limit|
+637|Speeding While Towing - 22406b|Amount Over Limit|
+638|Commercial Speed Veh - 22406.1(a),22406.1(b|Amount Over Limit|
+639|Speeding in a School Zone - 22358.4|Amount Over Limit|
+640|Squealing or Screeching Tires||
+641|Auto Theft||
+642|Suspension (Chargeable)||
+643|Turned Across Divided Section||
+644|Unsafe Turn - 22107||
+645|Claim - UIM|Claim Amount|
+646|Claim - UM|Claim Amount|
+647|Child Passenger Restraint - 27360,27360.5,27363b||
+648|Unsafe Operator||
+649|Restricted Speed/Weather Conditions - 22363||
+650|Unsafe Start, Park, Stop, Standing||
+651|Vehicle Emissions Suspension||
+652|Vehicular Injury||
+653|Manslaughter w/Gross - 191.5a,192c1-192c4,192.3c,192.3d||
+654|Manslaughter w/o Gross - 192c,192.3a,192.3b||
+655|Violation of License Restrictions - 14603||
+656|Violating Safety Zone - 34506,34506.3,34506a||
+657|Permit Driver Out of Classification - 14606a||
+658|Drinking in Vehicle - 23221||
+659|Possession of Alcohol - 23224a,23224b||
+660|Violation of Promise to Appear - 40508a,40509.5,42003||
+661|Wrong Direction Around Traffic Island||
+662|Wrong Direction Divided Street||
+663|Claim - Liability|Claim Amount|
+664|Claim - Collision|Claim Amount|
+665|Claim - Towing|Claim Amount|
+666|Violation of Suspension - DUI - 14601.2a||
+667|Violation of Restriction - DUI - 14601.2b||
+668|False Statement - 20, 31||
+669|Financial Responsibility - 16028,16020a,16029||
+670|Brakes - 26302, 26301.5, 26303||
+671|License Plate - 5200,5201,5202,5204A||
+672|Exhaust Modified - 27151A||
+673|Explosives Transportation - 31602,31602a,31602b,31602c||
+674|Interfere with Traffic Device - No Injury - 21464a, 21464b||
+675|Interfere with Traffic Device - Injury - 21464c||
+676|Malicious Mischief/Tampering - 10852,10853,10854||
+677|Malicious Acts - Bodily Harm - 38318.5b||
+678|Malicious Acts - Remove Marker - 38318.5a||
+679|Throwing Substance - No Injury - 23110a,38318a||
+680|Throwing Substance - Injury - 23110b, 38318b||
+681|Throwing Lighted Substance - 23111||
+682|Throwing Matter on Highway - 23112a||
+683|Construction - Disobey Signs/Controller - 21367b||
+684|Passing Animals - 21759||
+685|Pass Car Stopped for Pedestrian - 21951||
+686|Maximum Designated Vehicle Speed - 22406,22407||
+687|Stop at Inoperative Signal - 21800d||
+688|Turn Prohibited by Sign - 22101d||
+689|Turn on Red Light - 21453b||
+690|Use of Two-Way Left Turn Lane - 21460.5c,21460.5||
+691|Turning Across Bicycle Lane - 21717,21209a||
+692|Yield on Left Turn - 21801a,21801b||
+693|Yielding Right-Of-Way to Blind Pedestrian - 21963||
+694|Yield when Overtaken - 21753||
+695|Transport Person in Truck Load Space - 23116a||
+696|Unsafe/Overweight Vehicle Load - 2803a,2803c||
+697|Unsafe Vehicle Load - No Permit - 2803b||
+698|Enter Intersection Without Space - 22526a||
+699|Turn at Intersection Without Space - 22526b||
+700|Altered License Plates - 4464||
+701|Double Lines/One Broken Line - 21460,21460a,24160b||
+702|Driving with Parking Lights - 24800||
+703|Entering Highway from Service Road - 21652||
+704|On-ramp Exit - 21664||
+705|Open Door - 22517||
+706|Right of Oncoming Vehicle - 21660||
+707|Three Lane Highway - 21659||
+708|Violating Promise to Correct - 40616||
+709|Using Wireless Phone - 23123||
+710|Using Wireless Phone while Under 18 - 23124||
+711|Texting - 23123.5||
+712|Turn - Lane Use - 22100a, 22100b||
+713|Yield to Vehicle in Intersection - 21800a,21800b,21800c||
+714|Failure to Stop - 21452, 21455, 21457a||
+715|DUI, Drugs - No Injury - 23152c||
+716|Yield - Entering Hwy - 21804a||
+717|Enter RR Xing Without Sufficient Space - 22526c||
+718|Commercial Speed - 22406.5, 22406c, 22406d, 22406e||
+719|Driving Unregistered Vehicles||
+720|Lighting - Fix It Only||
+721|Other Equipment||
+722|Transporting Explosives||
+723|Passing Subject to Section 22406||
+724|Other Yield||
+725|Spilling Load on Highway||
+726|Commercial Chargeable||
+727|Commercial Chargeable Moving||
+728|Commercial Non Chargeable||
+729|Commercial Non Chargeable Moving||
+730|Drive on Levee, Canal Bank, etc||
+731|Motorized Bike Prohibited Bike Path||
+732|Coasting Prohibited||
+733|Unlawful Riding in Trailer||
+734|Op Golf Cart on Hwy/AZ Not = 25||
+735|PIP Claim|Claim Amount|
+736|Failure to Use Ignition Interlock Device - 23575||
 
 #### Discount Codes
 
