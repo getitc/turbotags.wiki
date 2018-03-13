@@ -416,6 +416,10 @@ Code|Violation|Attribute1|Attribute2
 140|Uninsured Motorist Claim|Amount of Claim|
 141|Underinsured Motorist Claim|Amount of Claim|
 142|Medical Payments Claim|Amount of Claim|
+143|PIP Claim|Amount of Claim|
+144|Use of Wireless Device without Handsfree while Driving||
+145|Use of Wireless Device for Text-Based Comm. while Driving||
+146|Failure to Use Ignition Interlock Device||
 
 #### CA Violation Codes
 California has a unique set of violation codes as described below.
