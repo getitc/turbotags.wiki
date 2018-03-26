@@ -22,6 +22,17 @@ DriverID|Integer|The ID Number of the driver|"driverid", "drv1", "1"
 DriversTraining|Boolean|True if the driver has completed a driver training course|"driverstraining", "drv1", "Y"
 DrugAwarness|Boolean|True if the driver has completed a drug awareness training program|"drugawareness", "drv1", "Y"
 DrvLicenseNumber|String|The license number of the drivers license issued to the driver|"drvlicensenumber", "drv1", "14145504"
+EducationLevel|String(1)|A single-character representation of the education level of the driver. Valid values are:
+* "B" - Bachelors Degree
+* "S" - Masters Degree
+* "P" - PHD/Doctorate
+* "M" - Medical Degree
+* "L" - Law Degree
+* "N" - No High School Diploma
+* "H" - High School Diploma
+* "A" - Associates Degree
+* "C" - Some College, no Degree
+* "V" - Vocational/Technical Degree
 EmailAddress|String|The e-mail address of the driver|"emailaddress", "drv1", "Adriver@somedomain.com"
 Employed|EmploymentType|The char representing the employment status of the driver|"employed", "drv1", "E"
 EmployedDate|Date|The date on which the driver began employment with current employer|"employeddate", "drv1", "04/05/1998"
