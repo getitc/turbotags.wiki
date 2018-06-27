@@ -4,7 +4,7 @@ Sample tag [retired(full-time)]:
 "industryoccupation","drv1","020"
 
 ## Industries
---|--
+---|---
 Homemaker(full-time)|01
 Retired(full-time)|02
 Unemployed|03
@@ -29,4 +29,4 @@ Sports/Recreation|AS
 Travel/Transportation/Storage|AT
 
 ## Occupations
---|--
+---|---
