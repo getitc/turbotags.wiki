@@ -4,6 +4,7 @@ Sample tag [retired(full-time)]:
 "industryoccupation","drv1","020"
 
 ## Industries
+Name|Code
 ---|---
 Homemaker(full-time)|01
 Retired(full-time)|02
@@ -29,4 +30,5 @@ Sports/Recreation|AS
 Travel/Transportation/Storage|AT
 
 ## Occupations
+Name|Code
 ---|---
