@@ -58,6 +58,7 @@ CoPIPDed|Integer|The deductible for PIP at which the car was actually rated.|"co
 CoPIPLimit|Integer|The coverage limit for PIP at which the car was actually rated|"copiplimit","car1","10000"
 CoPIPPPO|Boolean|True if the car was actually rated with a PPO option for PIP.|"copipppo","car1","Y"
 CoPIPType|[PIPType](https://github.com/getitc/turbotags/wiki/Custom-Types#piptype-colorado)|The char representing the type of PIP coverage actually rated, if applicable|"copiptype","car1","A"
+CoPIPWorkLossRejection|String|The type of PIP work loss rejection the car was actually rated with (used only in applicable states)|"copipworklossrejection","car1","R"
 CoPPILimit|Integer|The coverage limit for PPI at which the car was actually rated.|"coppilimit","car1","50000"
 CoRentalLimit|Integer|The coverage limit for Rental at which the car was actually rated.|"corentallimit","car1","50"
 CoStackedPIP|Boolean|True if the car was actually rated with Stacked PIP coverage|"costackedpip","car1","Y"
