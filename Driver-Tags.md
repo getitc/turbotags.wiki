@@ -105,6 +105,7 @@ SuspendedLic|Boolean|True if the driver has a suspended license|"suspendedlic", 
 Surcharge|Integer|The code number of a surcharge applying to this driver.  See "Surcharge Codes" section.|"surcharge", "drv1", "3013"
 Title|String|The title of the driver’s name|"title", "drv1", "Mr"
 ViolPoints|Integer|The total violation points for this driver|"violpoints", "drv1", "3"
+WaiveIncomeLoss|Boolean|Reject PIP Income Loss Benefits (MN Only)|"waiveincomeloss","drv1","N"
 WorkPhone|String|The work telephone number of the driver|"workphone", "drv1", "(972) 245-3660"
 WorkPhoneExt|String|The work telephone extension of the driver|"workphoneext", "drv1", "239"
 ZipCode|String|The ZIP Code in which the driver currently resides|"zipcode", "drv1", "75006"
