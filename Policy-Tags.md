@@ -75,6 +75,7 @@ OccasionalOperator|Boolean|True if the driver is only an occasional operator|"oc
 PrimaryCar|Integer|The number of the car primarily operated by the driver|"primarycar", "drv1", "1"
 PriorCompID|Integer|The [company id](https://github.com/getitc/turbotags/wiki/Custom-Types#priorcompid) for the driver’s prior insurance policy, if applicable|"priorcompid", "drv1", ""
 PriorDaysLapse|Integer|The number of days lapse between the prior and requested coverage|"priordayslapse", "drv1", "0"
+PriorExpDate|Date|The date on which the driver's prior insurance policy expires|"priorexpdate", "pol0", "09/11/2001"
 PriorInsurance|Boolean|True if the driver had an insurance policy prior to that being requested|"priorinsurance", "drv1", "Y"
 PriorLiabLim1|Integer|The Per Person Bodily Injury Liability limit provided on the prior policy|"priorliablim1", "drv1", "20"
 PriorLiabLim2|Integer|The Per Accident Bodily Injury Liability limit provided on the prior policy|"priorliablim2", "drv1", "40"
