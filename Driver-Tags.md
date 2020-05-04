@@ -36,6 +36,7 @@ EmployerPhone|String|The primary phone number of the employer of the driver|"emp
 EmployerState|String|The state in which the employer of the driver is located|"employerstate", "drv1", "TX"
 EmployerZipCode|String|The ZIP Code in which the employer of the driver is located|"employerzipcode", "drv1", "75006"
 Excluded|Boolean|True if this driver is to be excluded from the policy|"excluded", "drv1", "Y"
+ExcludeFromPip|Boolean|True if this driver is to be excluded from PIP coverage|"excludefrompip", "drv1", "Y"
 FirstName|String|The first name of the driver|"firstname", "drv1", "John"
 ForeignNatl|Boolean|True if the driver is a foreign national|"foreignnatl", "drv1", "Y"
 Gender|String|The gender of the driver, used to handle Non-Binary|"gender", "drv1", "M"
