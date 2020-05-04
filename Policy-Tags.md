@@ -105,6 +105,7 @@ NumOfDrivers|Integer|The number of drivers on the policy|"numofdrivers", "pol0",
 NumOfExclusions|Integer|The number of excluded drivers on the policy|"numofexclusions", "pol0", "0"
 NumOfNotes|Integer|The number of notes entered on the policy|"numofnotes", "pol0", "0"
 NumOfPayments|Integer|The number of payments applicable if the policy is financed.|"numofpayments", "pol0", "12"
+NumOfOtherResidentsExcludedFromPIP|Integer|The total number of non-rated residents living in the household that are excluded from PIP.|"numofotherresidentsexcludedfrompip", "pol0", "0"
 NumOfPaymentsOverride|Integer|The overriding number of payments, if the policy is financed.|"numofpaymentsoverride", "pol0", "0"
 Occupation|String|The occupation of the Named Insured|"occupation", "pol0", "Plumber"
 OriginalSaveDate|Date|The date on which the quote was originally completed and saved|"originalsavedate", "pol0", "09/11/2001"
