@@ -180,6 +180,7 @@ OutStatePIPPremium|Float|The chargeable premium for Out State PIP|"outstatepippr
 PassSeatRestraint|[Passive Seat Restraint Type](https://github.com/getitc/turbotags/wiki/Custom-Types#passiverestrainttype)|The type of passive seat restraint, if any, in the car|"passseatrestraint","car1","B" 
 PercentToWork|Integer|The number of miles the car is driven to/form work as a percentage of total miles.|"percenttowork","car1","50"
 PIP|Boolean|True if Personal Injury Protection coverage is to be written on the car.|"pip","car1","Y"
+PIPAttendantCareOption|Boolean|True if PIP Attendant Care Option is to be written on the car|"pipattendantcareoption","car1","Y"
 PIPAttendantCareOptionLimit|Integer|The PIP Attendant Care Option Limit selected in the interface|"pipattendantcareoptionlimit","car1","25000"
 PipAttendantCareOptionPremium|Float|The PIP attendant care premium|"pipattendantcareoptionpremium","car1","100.00"
 PIPCoPay|Boolean|True if there is a co-pay for PIP covered expenses|"pipcopay","car1","Y"
