@@ -43,7 +43,7 @@ Gender|String|The gender of the driver, used to handle Non-Binary|"gender", "drv
 GoodCredit|Boolean|True if the driver has good credit|"goodcredit", "drv1", "Y"
 GoodStudent|Boolean|True if the driver is a good student|"goodstudent", "drv1", "Y"
 GroupCode|Integer|The group code for the driver|"groupcode", "drv1", "12"
-HealthInsuranceCarrier|MIHealthInsuranceCarrier|Health insurance carrier.  Used for MI PIP|"healthinsurancecarrier", "drv1", "MCare"
+[HealthInsuranceCarrier](https://github.com/getitc/turbotags/wiki/Custom-Types#mihealthinsurancecarrier)|MIHealthInsuranceCarrier|Health insurance carrier.  Used for MI PIP|"healthinsurancecarrier", "drv1", "MCare"
 HomePhone|String|The home telephone number of the driver|"homephone", "drv1", "(972) 555-1234"
 IndustryOccupation|String|3-digit code describing the [industry and occupation](https://github.com/getitc/turbotags/wiki/Industry-Occupation) of the driver.|"industryoccupation", "drv1", "020"
 InternatDL|Boolean|True if the driver has an international drivers license|"internatdl", "drv1", "Y"
