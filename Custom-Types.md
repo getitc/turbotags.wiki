@@ -243,6 +243,15 @@ F|Prim Med – Loss Waiver/Excess Work Loss
 G|Excess Med – Loss Waiver/Excess Work Loss
 H|Excess Med – Loss Waiver/Prim Work Loss
 
+#### MIHealthInsuranceCarrier (Michigan)
+
+Field Value|Actual Value
+---|---
+MCare|Medicare
+MCaid|Medicaid
+QualCovg|Qualified Coverage
+NotQualCovg|Not Qualified Coverage
+
 #### PIPType (North Dakota)
 
 Field Value|Actual Value
@@ -1476,12 +1485,4 @@ Prior Company ID|Name
 768|WORKMENS AUTO INS CO                   
 10265|YOUNG AMERICA INS CO           
 
-#### MIHealthInsuranceCarrier
-
-Field Value|Actual Value
----|---
-MCare|Medicare
-MCaid|Medicaid
-QualCovg|Qualified Coverage
-NotQualCovg|Not Qualified Coverage
 
