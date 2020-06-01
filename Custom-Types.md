@@ -1476,3 +1476,12 @@ Prior Company ID|Name
 768|WORKMENS AUTO INS CO                   
 10265|YOUNG AMERICA INS CO           
 
+#### MIHealthInsuranceCarrier
+
+Field Value|Actual Value
+---|---
+MCare|Medicare
+MCaid|Medicaid
+QualCovg|Qualified Coverage
+NotQualCovg|Not Qualified Coverage
+
