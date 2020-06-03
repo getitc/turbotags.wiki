@@ -9,11 +9,11 @@
 | $500,000 | 500000 |
 | Unlimited | 2147483646 |
 
-Here is a sample tt2 snippet for rating with unlimited PIP: 
+> Here is a sample tt2 snippet for rating with unlimited PIP: 
 
-"pip","car1","Y"
+> "pip","car1","Y"
 
-"piplimit","car1","2147483646"
+> "piplimit","car1","2147483646"
 
 > Here is a sample tt2 snippet for rejecting PIP:
 
@@ -29,23 +29,25 @@ Here is a sample tt2 snippet for rating with unlimited PIP:
 | $50,000 |	50000 |
 | $100,000 | 100000 |
 
-Here is a sample tt2 snippet for rating Attendant Care Option coverage at $25,000:
+> Here is a sample tt2 snippet for rating Attendant Care Option coverage at 5,000:
 
-"pipattendantcareoption","car1","Y"
+> "pipattendantcareoption","car1","Y"
 
-"pipattendantcareoptionlimit","car1","25000"
+> "pipattendantcareoptionlimit","car1","25000"
 
-Here is a tt2 snippet for rejecting Attendant Care Option coverage:
+> Here is a tt2 snippet for rejecting Attendant Care Option coverage:
 
-"pipattendantcareoption","car1","N"
+> "pipattendantcareoption","car1","N"
 
 **•	There are 4 new PIP-related underwriting questions:**
 
-*	Total number of household members not listed on policy.  Valid values range from 0 to 99.  "totalresidentsinhousehold","pol0","3"
+	1. Total number of household members not listed on policy.  Valid values range from 0 to 99.  "totalresidentsinhousehold","pol0","3"
 
-*	Total number of household members not listed on policy that are excluded from PIP.  Valid values range from 0 to 99.  "numofotherresidentsexcludedfrompip","pol0","0"
+	2. Total number of household members not listed on policy that are excluded from PIP.  Valid values range from 0 to 99.  "numofotherresidentsexcludedfrompip","pol0","0"
 
-*	Health insurance carrier of the driver.  Valid values:
+        3.  Should this driver be excluded from PIP coverage?  Valid values: Y or N.  "excludefrompip","drv1","N"
+
+	4. Health insurance carrier of the driver.  Valid values:
 
 | Carrier | tt2 Tag Value |
 | :--- | :--- |
