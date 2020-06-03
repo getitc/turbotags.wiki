@@ -74,6 +74,8 @@ Here is a tt2 snippet for rejecting Attendant Care Option coverage:
 | $300,000 CSL | 300 | -1 |
 | $500,000 CSL | 500 | -1 |
 
+"liabbi","car1","Y"
+
 "liablimits1","car1","100"
 
 "liablimits2","car1","300"
