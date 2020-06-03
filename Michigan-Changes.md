@@ -1,6 +1,6 @@
 # Michigan limit changes starting July 2, 2020
 
-**•   PIP coverage can be rated at the following limits or can be rejected.  All vehicles must have the same limit.**
+### PIP coverage can be rated at the following limits or can be rejected.  All vehicles must have the same limit.
 
 | Limit | tt2 Tag Value | 
 | :--- | :--- |
@@ -19,7 +19,7 @@
 
 > "pip","car1","N"
 
-**•	Attendant Care Option can be rated at the following limits or can be rejected.  All vehicles must have the same limit.**
+### Attendant Care Option can be rated at the following limits or can be rejected.  All vehicles must have the same limit.
 
 | Limit | tt2 Tag Value |
 | :--- | :--- |
@@ -39,27 +39,30 @@
 
 > "pipattendantcareoption","car1","N"
 
-**•	There are 4 new PIP-related underwriting questions:**
+### There are 4 new PIP-related underwriting questions
 
-	1. Total number of household members not listed on policy.  Valid values range from 0 to 99.  "totalresidentsinhousehold","pol0","3"
+  * Total number of household members not listed on policy.  Valid values range from 0 to 99.
+    "totalresidentsinhousehold","pol0","3"
 
-	2. Total number of household members not listed on policy that are excluded from PIP.  Valid values range from 0 to 99.  "numofotherresidentsexcludedfrompip","pol0","0"
+  * Total number of household members not listed on policy that are excluded from PIP.  Valid values range from 0 to 99.
+     "numofotherresidentsexcludedfrompip","pol0","0"
 
-        3.  Should this driver be excluded from PIP coverage?  Valid values: Y or N.  "excludefrompip","drv1","N"
+  * Should this driver be excluded from PIP coverage?  Valid values: Y or N.  
+   "excludefrompip","drv1","N"
 
-	4. Health insurance carrier of the driver.  Valid values:
+  * Health insurance carrier of the driver.  Valid values:
 
-| Carrier | tt2 Tag Value |
-| :--- | :--- |
-| Medicare | Mcare |
-| Medicaid | Mcaid |
-| Qualified Coverage | QualCovg |
-| Not Qualified Coverage | NotQualCovg |
+    | Carrier | tt2 Tag Value |
+    | :--- | :--- |
+    | Medicare | Mcare |
+    | Medicaid | Mcaid |
+    | Qualified Coverage | QualCovg |
+    | Not Qualified Coverage | NotQualCovg |
 
-"healthinsurancecarrier","drv1","QualCovg"
+    "healthinsurancecarrier","drv1","QualCovg"
 
 
-**•	Liability BI can be rated at the following limits or can be rejected.  All vehicles must have the same limit.**
+### Liability BI can be rated at the following limits or can be rejected.  All vehicles must have the same limit.
 
 |Limit | liablimits1 | liablimits2 |
 | :--- | :--- | :---
@@ -82,7 +85,7 @@
 
 "liablimits2","car1","300"
 
-**•	Limited PD can be rated at $3,000 or can be rejected.  All vehicles must have the same limit.**
+### Limited PD can be rated at ,000 or can be rejected.  All vehicles must have the same limit.
 
 "limitedliabpd","car1","Y"
 
