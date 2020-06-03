@@ -1,1 +1,0 @@
-Click on the state link from the sidebar
