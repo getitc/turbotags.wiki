@@ -2,7 +2,7 @@
 
 **•   PIP coverage can be rated at the following limits or can be rejected.  All vehicles must have the same limit.**
 
-> | Limit | tt2 Tag Value | 
+| Limit | tt2 Tag Value | 
 | :--- | :--- |
 | $50,000 | 50000 |
 | $250,000 | 250000 |
