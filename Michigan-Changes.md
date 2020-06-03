@@ -2,22 +2,22 @@
 
 **•   PIP coverage can be rated at the following limits or can be rejected.  All vehicles must have the same limit.**
 
-| Limit | tt2 Tag Value | 
+> | Limit | tt2 Tag Value | 
 | :--- | :--- |
 | $50,000 | 50000 |
 | $250,000 | 250000 |
 | $500,000 | 500000 |
 | Unlimited | 2147483646 |
 
-Here is a sample tt2 snippet for rating with unlimited PIP: 
+> Here is a sample tt2 snippet for rating with unlimited PIP: 
 
-"pip","car1","Y"
+> "pip","car1","Y"
 
-"piplimit","car1","2147483646"
+> "piplimit","car1","2147483646"
 
-Here is a sample tt2 snippet for rejecting PIP:
+> Here is a sample tt2 snippet for rejecting PIP:
 
-"pip","car1","N"
+> "pip","car1","N"
 
 **•	Attendant Care Option can be rated at the following limits or can be rejected.  All vehicles must have the same limit.**
 
