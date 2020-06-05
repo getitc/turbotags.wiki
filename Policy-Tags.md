@@ -187,7 +187,7 @@ SecondaryProgramID|Integer|The id number of the rating program for the Secondary
 SecondaryProgramName|String|The name of the rating program for the Secondary Company (IL Only)|"secondaryprogramname", "pol0", ""
 SecondaryThirdPartyCredit|String|The third-party credit response data for the Secondary Company|"secondarythirdpartycredit", "pol0", ""
 SecurityVerificationFee|Float|The amount of any applicable security verification fee|"securityverificationfee", "pol0", "0"
-Sex|[Gender Type](https://github.com/getitc/turbotags/wiki/Custom-Types#gendertype)|The gender of the Named Insured.|"sex", "pol0", "M"
+Sex|[Sex Type](https://github.com/getitc/turbotags/wiki/Custom-Types#sextype)|The gender of the Named Insured.|"sex", "pol0", "M"
 SR22Fee|Float|The fee for filing an SR-22, if applicable.|"sr22fee", "pol0", "0"
 SSN|String|The social security number of the Named Insured|"ssn", "pol0", "123-45-6789"
 StampFee|Float|The amount of the stamping fee, if applicable|"stampfee", "pol0", "0"
