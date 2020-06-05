@@ -7,12 +7,20 @@ Field Value|Actual Value
 Y|True
 N|False
 
+#### SexType
+
+Field Value|Actual Value
+---|---
+M|Male
+F|Female
+
 #### GenderType
 
 Field Value|Actual Value
 ---|---
 M|Male
 F|Female
+X|Non-Binary
 
 #### MaritalType
 
