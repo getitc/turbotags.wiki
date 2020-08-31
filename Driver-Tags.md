@@ -7,6 +7,7 @@ Address2|String|The second line of the driver’s address|"address2", "drv1", "B
 BankLienJudgStat|Boolean|True if there an existing bank lien or judgment against the driver|"banklienjudgstat", "drv1", "Y"
 CellPhone|String|The cellular/mobile telephone number of the driver|"cellphone", "drv1", "(123) 456-7890"
 City|String|The city in which the driver resides|"city", "drv1", "Dallas"
+CivilUnion|Boolean|If the driver's Marital Status is 'Married', indicates if that marriage is a civil union|"civilunion", "drv1", "N"
 CoDrvTierStr|String|The string actually assigned as the driver tier.|"codrvtierstr", "drv1", "tierone"
 CoGender|String|The gender of the driver as rated by the company, used to handle Non-Binary when it's not supported|"cogender", "drv1", "M"
 County|String|The county in which the driver resides|"county", "drv1", "Dallas"
