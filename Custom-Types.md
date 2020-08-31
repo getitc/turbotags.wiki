@@ -31,6 +31,8 @@ S|Single
 D|Divorced
 E|Separated
 W|Widowed
+C|Domestic Partner
+L|Common Law
 
 #### PolicyType
 
