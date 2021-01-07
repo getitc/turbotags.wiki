@@ -63,7 +63,7 @@ MonthsMVRExper|Integer|The number of months of verifiable motor vehicle experien
 MonthsNoBillCollector|Integer|The number of months without contact from a bill collector|"monthsnobillcollector", "drv1", "60"
 MonthsNoPastDue|Integer|The number of months with no past-due accounts|"monthsnopastdue", "drv1", "60"
 MonthsSuspended|Integer|The number of months since the driver’s license was last suspended|"monthssuspended", "drv1", "60"
-MultiPolicies|Boolean|True if the driver has multiple policies with one company. Also referred as CompanionPolicy|"multipolicies", "drv1", "Y"
+MultiPolicies|Boolean|True if the driver has multiple policies with one company. Also referred as Companion|"multipolicies", "drv1", "Y"
 MVRDateOrdered|Date|The date on which the MVR was ordered for the driver|"mvrdateordered", "drv1", "09/11/2001"
 MVRStatus|Boolean|True if an MVR has been ordered|"mvrstatus", "drv1", "Y"
 MVRURL|String|The url link for the MVR report|"mvrurl", "drv1", ""
