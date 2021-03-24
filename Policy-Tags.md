@@ -111,6 +111,7 @@ Occupation|String|The occupation of the Named Insured|"occupation", "pol0", "Plu
 OriginalSaveDate|Date|The date on which the quote was originally completed and saved|"originalsavedate", "pol0", "09/11/2001"
 PaymentAmountX|Float|The dollar amount of a specific payment. This is an enumerated tag.  The range for X is 1-24.  To denote a specific payment, replace X with the number of that payment.  Payment of 0 means no payment.|"paymentamount3", "pol0", "325.47"
 PaymentTotal|Float|The total of all of the monthly payments|"paymenttotal", "pol0", "1002.30"
+PaperlessDiscount|Boolean|True if requesting a paperless discount, otherwise false.|"paperlessdiscount", "pol0", "Y"
 PayPlanDescription|String|The description of the pay plan selected|"payplandescription", "pol0", "10 payments, 10% down"
 PercentDown|Float|The percentage of premium to be collected as a down payment.|"percentdown", "pol0", "20.1"
 PFPayPlanID|Integer|The selected pay plan id number.|"pfpayplanid", "pol0", "-1"
