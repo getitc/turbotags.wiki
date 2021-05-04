@@ -1495,4 +1495,22 @@ Prior Company ID|Name
 768|WORKMENS AUTO INS CO                   
 10265|YOUNG AMERICA INS CO           
 
+#### ReasonForNoInsurance
+
+Field Value|Description
+---|---
+NoReasonGiven|Select One
+CarInStorage|Car In Storage
+CompanyCar|Company Car
+DeployedMilitary|Deployed Military
+DidNotOwnVehicle|Did Not Own Or Operate a Vehicle
+DrivingWithoutInsurance|Driving Without Insurance
+Incarcerated|Incarcerated
+NoInsuranceRequired|No Insurance Required
+OutOfCountry|Out of Country
+PhysicallyImpaired|Physically Impaired/Ill
+SelfInsured|Self Insured
+UnderOthersPolicy|Under Someone Else's Policy
+Other|Other
+
 
