@@ -269,6 +269,13 @@ Field Value|Actual Value
 B|Basic
 E|Extended
 
+#### PIPType (Maryland)
+
+Field Value|Actual Value
+---|---
+A|PIP 
+G|Limited
+
 #### CollType (Michigan)
 
 Field Value|Actual Value
