@@ -91,6 +91,7 @@ LastQuotedDate|Date|The date on which the policy was last quoted.|"lastquoteddat
 LawEnforceFee|Float|The amount of the law enforcement fee, if applicable.|"lawenforcefee", "pol0", "0"
 LeadSource|String|The source from which the business originated.|"leadsource", "pol0", "Yellow Pages"
 Marital|[Marital Type](https://github.com/getitc/turbotags/wiki/Custom-Types#maritaltype)|The marital status of the Named Insured|"marital", "pol0", "M"
+MarketingNumber|String|30 character free-form field for agency to use.|"marketingnumber", "pol0", "text"
 MiddleName|String|The middle name (or initial) of the Named Insured|"middlename", "pol0", "Q"
 MonthlyFinanced|Boolean|Indicates if the policy is monthly financed|"monthlyfinanced", "pol0", "Y"
 MunicipalTax|Float|The amount of the municipal tax|"municipaltax", "pol0", "0"
