@@ -1,4 +1,4 @@
-The tags at this level all have a scope of “drvX”.
+The tags at this level all have a scope of “drvX”. If this is for excluded driver then the scope is "excX". 
 
 Tag|Type|Description|Example
 ---|---|---|---
