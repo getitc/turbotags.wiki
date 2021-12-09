@@ -78,7 +78,7 @@ MultiPolicies|Boolean|True if the driver has multiple policies with one company.
 MVRDateOrdered|Date|The date on which the MVR was ordered for the driver|"mvrdateordered", "drv1", "09/11/2001"
 MVRStatus|Boolean|True if an MVR has been ordered|"mvrstatus", "drv1", "Y"
 MVRURL|String|The url link for the MVR report|"mvrurl", "drv1", ""
-NativeLanguage|[Language Type](https://github.com/getitc/turbotags/wiki/Custom-Types#languagetype)|The drivers's native language|"nativelanguage,"drv1","English"
+NativeLanguage|[Native Language](https://github.com/getitc/turbotags/wiki/Custom-Types#nativelanguage)|The drivers's native language|"nativelanguage,"drv1","English"
 NonSmoker|Boolean|True if the driver does not smoke|"nonsmoker", "drv1", "Y"
 NumOfSusps|Integer|The number of DMV Actions (suspensions) entered for this driver|"numofsusps,"drv1","0"
 NumOfViols|Integer|The number of violations entered for this driver|"numofviols", "drv1", "3"
