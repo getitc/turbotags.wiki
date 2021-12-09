@@ -107,7 +107,6 @@ Funeral|Boolean|True if Funeral Expenses coverage is selected in the interface.|
 FuneralLimit|Integer|The coverage amount for Funeral Expenses selected in the interface.|"funerallimit","car1","10000"
 FuneralPremium|Float|The chargeable premium for Funeral Expenses coverage.|"funeralpremium","car1","100.00"
 Garaged|Boolean|True if the car is kept in a garage.|"garaged","car1","Y"
-
 GarageAddressSameAsMailing|Boolean|True if the vehicie is garaged at the Insured's mailing address|"garageaddresssameasmailing","car1","Y"
 GaragingAddr1|String|The first line of the address at which the car is garaged.|"garagingaddr1","car1","12 Lost Loops"
 GaragingAddr2|String|The second line of the address at which the car is garaged.|"garagingaddr2","car1","Building A"
