@@ -1520,4 +1520,14 @@ SelfInsured|Self Insured
 UnderOthersPolicy|Under Someone Else's Policy
 Other|Other
 
+#### NativeLanguage
+
+Field Value|Description
+---|---
+English|English
+Spanish|Spanish
+German|German
+Korean|Korean
+Polish|Polish
+French|French
 
