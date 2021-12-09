@@ -101,7 +101,7 @@ PriorMonthsCovg|Integer|The number of months during which the driver previously 
 PriorTransferLevel|PriorTransferLevelType|The transfer level of the prior policy|"priortransferlevel", "drv1", "1"
 PropertyInsurance|Boolean|True if the driver has property insurance|"propertyinsurance", "drv1", "Y"
 RankE5OrHigher|Boolean|True if the driver is in the military and holds a rank of E5 or higher|"ranke5orhigher", "drv1", "Y"
-ReasonForNoInsurance|[ReasonForNoInsurance Type](https://github.com/getitc/turbotags/wiki/Custom-Types#reasonfornoinsurancetype)|Reason the applicant currently does not have insurance|"reasonfornoinsurance,"drv1","NoReasonGiven"
+ReasonForNoInsurance|[ReasonForNoInsurance Type](https://github.com/getitc/turbotags/wiki/Custom-Types#reasonfornoinsurance)|Reason the applicant currently does not have insurance|"reasonfornoinsurance,"drv1","NoReasonGiven"
 Relation|RelationType|The relationship between the driver and the Named Insured|"relation", "drv1", "S"
 ResidencyStatus|ResidencyStatusType|The char representing whether the driver owns or rents/leases his/her residence|"residencystatus", "drv1", "O"
 ResidencyType|ResidencyType|The char representing the driver’s type of residence|"residencytype", "drv1", "H"
